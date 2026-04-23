@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1713721513 source:c:\users\srivi\onedrive\desktop\documents\sahana\libproject\libproject\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
